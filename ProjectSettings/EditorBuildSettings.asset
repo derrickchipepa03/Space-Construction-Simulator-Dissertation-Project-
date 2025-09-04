@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: c7a074d0241a54b2b970f2e62a35ac0a
+  - enabled: 1
+    path: Assets/Scenes/Robot Customization.unity
+    guid: 9fdf9e367f3ce42929825cc0546d7783
+  - enabled: 1
+    path: Assets/Scenes/Level_01.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Level_02.unity
+    guid: 4bf4fef745e334256bb474e2e86b81d6
+  - enabled: 1
+    path: Assets/Scenes/Level_03.unity
+    guid: 89c8df51462cc4e01ab5ee1c708036e3
+  - enabled: 0
+    path: Assets/Scenes/Level_04.unity
+    guid: dedb227ac63fd47ed87b7d75d20b3d29
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
